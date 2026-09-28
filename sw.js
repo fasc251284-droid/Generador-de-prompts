@@ -1,7 +1,7 @@
 /* Generador de Prompts · Colegio Juan Pablo II
    Guarda la app en el teléfono para que abra sin conexión.
    Al publicar una versión nueva, sube el número de VERSION. */
-const VERSION = 'prompts-jp2-v3';
+const VERSION = 'prompts-jp2-v5';
 const ARCHIVOS = ['./', './index.html', './manifest.json', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
