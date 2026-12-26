@@ -316,6 +316,24 @@ body.con-barra .barra{display:block}
 :root:root{--display:Nun,sans-serif; --body:Nun,sans-serif; --mono:Nun,sans-serif}
 body,button,input,select,textarea{font-family:Nun,sans-serif!important}
 </style>
+<style id="pc">
+/* Computador: aprovecha el ancho de la pantalla. El teléfono no cambia. */
+@media screen and (min-width:1000px){
+  :root{--lado:216px; --act-pc:#0868a8; --sel-pc:#e4f0f8; --hov-pc:#f1f6f9; --linea-pc:#dde6ec}
+  button, select, summary, [role=button]{cursor:pointer}
+  .nav{top:0!important; right:auto!important; left:0; bottom:0; width:var(--lado); max-width:none; margin:0; height:auto; display:flex!important; flex-direction:column; justify-content:flex-start; align-items:stretch; gap:4px;
+    padding:80px 12px 20px!important; border:0; border-right:1px solid var(--linea-pc); border-radius:0; background:#fff; -webkit-backdrop-filter:none; backdrop-filter:none; box-shadow:none; z-index:29; }
+  .nav .nav-in{flex:0 0 auto!important; width:100%; max-width:none; min-height:48px; margin:0; padding:6px 12px!important; display:flex; flex-direction:row; align-items:center; justify-content:flex-start; gap:12px; border-radius:12px; font-size:15px; font-weight:650; text-align:left; cursor:pointer}
+  .nav .nav-in:hover{background:var(--hov-pc)}
+  .nav .nav-in{background:var(--sel-pc); color:var(--act-pc); box-shadow:none}
+  .nav .nav-in::before, .nav .nav-in::after{content:none!important}
+  .nav .nav-in{display:flex; flex-direction:column; align-items:stretch; gap:4px; padding:0!important; background:none!important}
+  .nav .nav-in button{flex-direction:row; justify-content:flex-start; gap:12px; width:100%; min-height:48px; padding:6px 12px; border-radius:12px; font-size:15px; font-weight:650} .nav .nav-in button:hover{background:var(--hov-pc)} .nav .nav-in button.on{background:var(--sel-pc)} .nav .nav-in button.on svg{transform:none}
+  body > main{max-width:none!important; width:auto; margin:0 0 0 var(--lado)!important; padding:22px max(28px, calc((100vw - var(--lado) - 980px)/2)) 40px!important}
+  body.con-barra > main{padding-bottom:110px!important}
+  .top{padding-left:24px!important; padding-right:24px!important} .top-in{max-width:none}
+  .barra{left:var(--lado); bottom:0} .barra-in{max-width:1008px; grid-template-columns:auto minmax(0,1fr)} .toast{left:var(--lado); bottom:84px}}
+</style>
 </head>
 <body class="con-barra">
 
